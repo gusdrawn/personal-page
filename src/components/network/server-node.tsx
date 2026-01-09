@@ -1,6 +1,5 @@
 "use client"
 
-import Image from "next/image"
 
 interface ServerNodeProps {
   profile: {
@@ -42,7 +41,7 @@ export function ServerNode({ profile }: ServerNodeProps) {
           <div className="flex flex-col md:flex-row items-center gap-6">
             {/* Avatar */}
             <div className="relative w-24 h-24 md:w-28 md:h-28 rounded-lg overflow-hidden border border-primary/30 bg-secondary">
-              <Image src={profile.avatar || "/placeholder.svg"} alt={profile.name} fill className="object-cover" />
+              <img src={profile.avatar || "/placeholder.svg"} alt={profile.name} className="object-cover w-full h-full" />
             </div>
 
             {/* Info panel */}

@@ -1,0 +1,43 @@
+---
+import '@fontsource/geist-sans';
+import '@fontsource/geist-mono';
+import '../styles/globals.css';
+
+interface Props {
+	title: string;
+	description?: string;
+}
+
+const { title, description = "Ingeniero de Redes y Telecomunicaciones - Portfolio Personal" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/icon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		
+		<!-- Icons -->
+		<link rel="icon" href="/icon-light-32x32.png" media="(prefers-color-scheme: light)" />
+		<link rel="icon" href="/icon-dark-32x32.png" media="(prefers-color-scheme: dark)" />
+		<link rel="apple-touch-icon" href="/apple-icon.png" />
+
+		<style is:global>
+			:root {
+				--font-sans: 'Geist Sans', 'Inter', system-ui, -apple-system, sans-serif;
+				--font-mono: 'Geist Mono', 'JetBrains Mono', monospace;
+			}
+			
+			body {
+				font-family: var(--font-sans);
+			}
+		</style>
+	</head>
+	<body class="font-sans antialiased">
+		<slot />
+	</body>
+</html>
