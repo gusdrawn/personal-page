@@ -9,53 +9,50 @@ import { ProxyNode } from "./network/proxy-node"
 
 const cvData = {
   profile: {
-    name: "Tu Nombre",
-    title: "Network Engineer",
-    tagline: "Diseñando infraestructuras que conectan el mundo",
+    name: "Gustavo Guillen",
+    title: "Senior Network Engineer",
+    tagline: "Chile | 10+ years optimizing large-scale networks & hybrid cloud architectures",
     avatar: "/professional-portrait-tech-engineer-dark-backgroun.jpg",
   },
   about: {
     type: "router",
-    title: "Sobre Mí",
+    title: "Summary",
     content:
-      "Ingeniero de telecomunicaciones con más de 5 años de experiencia diseñando y administrando redes empresariales. Especializado en arquitecturas de alta disponibilidad, seguridad perimetral y optimización de rendimiento.",
+      "Senior Network Engineer with 10+ years of experience designing, implementing, and optimizing networks across Service Provider, Data Center, and multi-cloud environments. Expertise in hybrid cloud, SD-WAN, and network automation using Python and AI-powered observability.",
   },
   experience: {
     type: "firewall",
-    title: "Experiencia",
+    title: "Experience",
     items: [
-      { role: "Senior Network Engineer", company: "TechCorp", period: "2022 - Presente" },
-      { role: "Network Administrator", company: "DataCenter Inc", period: "2019 - 2022" },
-      { role: "IT Support Specialist", company: "StartupXYZ", period: "2018 - 2019" },
+      { role: "Senior Network Engineer", company: "Falabella Corporate Technology", period: "2019 - Present" },
+      { role: "Network Engineer", company: "NTT (Dimension Data)", period: "2018 - 2019" },
+      { role: "Network Consulting Engineer", company: "Layer2 Network Consulting", period: "2017 - 2017" },
     ],
   },
   education: {
     type: "switch",
-    title: "Educación",
+    title: "Education",
     items: [
-      { degree: "Máster en Ciberseguridad", institution: "Universidad Tecnológica", year: "2021" },
-      { degree: "Ing. Telecomunicaciones", institution: "Universidad Nacional", year: "2018" },
+      { degree: "Systems Engineer", institution: "Univ. Bicentenaria de Aragua", year: "2014" },
     ],
   },
   skills: {
     type: "server",
-    title: "Habilidades",
-    items: ["Cisco IOS", "Juniper", "Palo Alto", "AWS VPC", "Kubernetes", "Python", "Ansible", "Terraform"],
+    title: "Skills",
+    items: ["Cisco ACI", "Juniper MX", "Palo Alto", "SD-WAN", "Python Automation", "Azure", "GCP", "Oracle Cloud", "Cloudflare", "Infoblox"],
   },
   certifications: {
     type: "cloud",
-    title: "Certificaciones",
+    title: "Certifications",
     items: [
       { name: "CCNP Enterprise", issuer: "Cisco" },
-      { name: "AWS Solutions Architect", issuer: "Amazon" },
-      { name: "PCNSE", issuer: "Palo Alto Networks" },
+      { name: "CCNP Data Center", issuer: "Cisco" },
+      { name: "CCNA DevNet", issuer: "Cisco" },
     ],
   },
   socialLinks: [
-    { type: "email" as const, url: "mailto:tu@email.com", label: "Email" },
-    { type: "linkedin" as const, url: "https://linkedin.com/in/tu-perfil", label: "LinkedIn" },
-    { type: "github" as const, url: "https://github.com/tu-usuario", label: "GitHub" },
-    { type: "blog" as const, url: "https://tu-blog.com", label: "Blog" },
+    { type: "email" as const, url: "mailto:jobs@gustavoguillen.com", label: "Email" },
+    { type: "linkedin" as const, url: "https://linkedin.com/in/gustavo-guillen", label: "LinkedIn" },
   ],
 }
 
