@@ -79,12 +79,12 @@ export function NetworkTopology() {
       <NetworkBackground />
 
       {/* Cables SVG con líneas rectas */}
-      <NetworkCable startRef={serverRef} endRef={proxyRef} delay={0} isPortChannel />
       <NetworkCable startRef={serverRef} endRef={aboutRef} delay={0.5} />
       <NetworkCable startRef={serverRef} endRef={experienceRef} delay={1} />
       <NetworkCable startRef={serverRef} endRef={educationRef} delay={1.5} />
       <NetworkCable startRef={serverRef} endRef={skillsRef} delay={2} />
       <NetworkCable startRef={serverRef} endRef={certificationsRef} delay={2.5} />
+      <NetworkCable startRef={serverRef} endRef={proxyRef} delay={0} isPortChannel />
 
       {/* Header minimalista */}
       <header className="relative z-10 px-6 py-8 md:px-12">
