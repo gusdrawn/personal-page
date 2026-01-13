@@ -1,10 +1,10 @@
 "use client"
 
 import { ProxyIcon } from "./icons/proxy-icon"
-import { Mail, Linkedin, Github, Globe, FileText } from "lucide-react"
+import { Mail, Linkedin, Github, Globe, FileText, Twitter, Instagram, Facebook, Youtube, Coffee, BookOpen, FileDown, Archive } from "lucide-react"
 
 interface SocialLink {
-  type: "email" | "linkedin" | "github" | "blog" | "portfolio"
+  type: "email" | "linkedin" | "github" | "twitter" | "instagram" | "facebook" | "youtube" | "kofi" | "medium" | "cv"
   url: string
   label: string
 }
@@ -17,8 +17,13 @@ const linkIcons = {
   email: Mail,
   linkedin: Linkedin,
   github: Github,
-  blog: FileText,
-  portfolio: Globe,
+  twitter: Twitter,
+  instagram: Instagram,
+  facebook: Facebook,
+  youtube: Youtube,
+  kofi: Coffee,
+  medium: BookOpen,
+  cv: Archive,
 }
 
 export function ProxyNode({ links }: ProxyNodeProps) {
@@ -37,7 +42,7 @@ export function ProxyNode({ links }: ProxyNodeProps) {
               <h3 className="text-sm font-semibold text-foreground">Contacto</h3>
             </div>
           </div>
-          <span className="w-2 h-2 rounded-full bg-emerald-500" />
+          <span className="w-2 h-2 rounded-full bg-primary" />
         </div>
 
         {/* Endpoints grid */}
@@ -65,9 +70,9 @@ export function ProxyNode({ links }: ProxyNodeProps) {
 
         <div className="px-4 py-2 bg-secondary/30 border-t border-border flex items-center justify-between">
           <div className="flex gap-1.5">
-            <span className="led-traffic w-2 h-2 rounded-full bg-emerald-500 text-emerald-500" />
+            <span className="led-traffic w-2 h-2 rounded-full bg-primary text-primary" />
             <span
-              className="led-traffic-fast w-2 h-2 rounded-full bg-emerald-500 text-emerald-500"
+              className="led-traffic-fast w-2 h-2 rounded-full bg-primary text-primary"
               style={{ animationDelay: "0.2s" }}
             />
           </div>

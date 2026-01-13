@@ -41,7 +41,7 @@ export function DeviceNode({ type, title, children, className = "" }: DeviceNode
               <h3 className="text-sm font-semibold text-foreground">{title}</h3>
             </div>
           </div>
-          <span className="w-2 h-2 rounded-full bg-emerald-500" />
+          <span className="w-2 h-2 rounded-full bg-primary" />
         </div>
 
         {/* Device content */}
@@ -49,9 +49,9 @@ export function DeviceNode({ type, title, children, className = "" }: DeviceNode
 
         <div className="px-4 py-2 bg-secondary/30 border-t border-border flex items-center justify-between">
           <div className="flex gap-1.5">
-            <span className="led-traffic w-2 h-2 rounded-full bg-emerald-500 text-emerald-500" />
+            <span className="led-traffic w-2 h-2 rounded-full bg-primary text-primary" />
             <span
-              className="led-traffic-fast w-2 h-2 rounded-full bg-emerald-500 text-emerald-500"
+              className="led-traffic-fast w-2 h-2 rounded-full bg-primary text-primary"
               style={{ animationDelay: "0.3s" }}
             />
           </div>

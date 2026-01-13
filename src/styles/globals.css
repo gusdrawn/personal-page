@@ -4,40 +4,40 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Paleta más neutra y elegante */
-  --background: oklch(0.12 0.01 250);
-  --foreground: oklch(0.92 0.01 250);
-  --card: oklch(0.15 0.01 250);
-  --card-foreground: oklch(0.92 0.01 250);
-  --popover: oklch(0.15 0.01 250);
-  --popover-foreground: oklch(0.92 0.01 250);
-  --primary: oklch(0.7 0.12 180);
-  --primary-foreground: oklch(0.12 0.01 250);
-  --secondary: oklch(0.18 0.01 250);
-  --secondary-foreground: oklch(0.85 0.01 250);
-  --muted: oklch(0.22 0.01 250);
-  --muted-foreground: oklch(0.55 0.01 250);
-  --accent: oklch(0.65 0.1 165);
-  --accent-foreground: oklch(0.12 0.01 250);
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.577 0.245 27.325);
-  --border: oklch(0.25 0.01 250);
-  --input: oklch(0.2 0.01 250);
-  --ring: oklch(0.7 0.12 180);
-  --chart-1: oklch(0.7 0.12 180);
-  --chart-2: oklch(0.65 0.1 145);
-  --chart-3: oklch(0.55 0.1 280);
-  --chart-4: oklch(0.7 0.1 60);
-  --chart-5: oklch(0.6 0.1 320);
+  /* Paleta inspirada en el retrato: Azul Marino y Granate/Burdeos */
+  --background: oklch(0.12 0.03 255);
+  --foreground: oklch(0.98 0.01 255);
+  --card: oklch(0.15 0.04 255);
+  --card-foreground: oklch(0.98 0.01 255);
+  --popover: oklch(0.15 0.04 255);
+  --popover-foreground: oklch(0.98 0.01 255);
+  --primary: oklch(0.6 0.14 255);
+  --primary-foreground: oklch(0.12 0.03 255);
+  --secondary: oklch(0.25 0.06 255);
+  --secondary-foreground: oklch(0.9 0.02 255);
+  --muted: oklch(0.22 0.04 255);
+  --muted-foreground: oklch(0.65 0.03 255);
+  --accent: oklch(0.55 0.18 30);
+  --accent-foreground: oklch(1 0 0);
+  --destructive: oklch(0.55 0.2 25);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.25 0.05 255);
+  --input: oklch(0.2 0.04 255);
+  --ring: oklch(0.6 0.14 255);
+  --chart-1: oklch(0.6 0.14 255);
+  --chart-2: oklch(0.55 0.18 30);
+  --chart-3: oklch(0.65 0.12 200);
+  --chart-4: oklch(0.7 0.15 45);
+  --chart-5: oklch(0.5 0.1 280);
   --radius: 0.75rem;
-  --sidebar: oklch(0.15 0.01 250);
-  --sidebar-foreground: oklch(0.92 0.01 250);
-  --sidebar-primary: oklch(0.7 0.12 180);
-  --sidebar-primary-foreground: oklch(0.12 0.01 250);
-  --sidebar-accent: oklch(0.2 0.01 250);
-  --sidebar-accent-foreground: oklch(0.85 0.01 250);
-  --sidebar-border: oklch(0.25 0.01 250);
-  --sidebar-ring: oklch(0.7 0.12 180);
+  --sidebar: oklch(0.15 0.04 255);
+  --sidebar-foreground: oklch(0.98 0.01 255);
+  --sidebar-primary: oklch(0.6 0.14 255);
+  --sidebar-primary-foreground: oklch(0.12 0.03 255);
+  --sidebar-accent: oklch(0.2 0.05 255);
+  --sidebar-accent-foreground: oklch(0.9 0.02 255);
+  --sidebar-border: oklch(0.25 0.05 255);
+  --sidebar-ring: oklch(0.6 0.14 255);
 }
 
 @theme inline {
@@ -85,6 +85,7 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
@@ -95,6 +96,7 @@
   0% {
     stroke-dashoffset: 100;
   }
+
   100% {
     stroke-dashoffset: 0;
   }
@@ -102,20 +104,24 @@
 
 /* Enhanced animations for network effects */
 @keyframes blink {
+
   0%,
   100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0.3;
   }
 }
 
 @keyframes float {
+
   0%,
   100% {
     transform: translateY(0);
   }
+
   50% {
     transform: translateY(-5px);
   }
@@ -125,6 +131,7 @@
   0% {
     transform: translateY(-100%);
   }
+
   100% {
     transform: translateY(100vh);
   }
@@ -145,32 +152,40 @@
 
 /* LED realista que parpadea como tráfico de red */
 @keyframes ledTraffic {
+
   0%,
   100% {
     opacity: 0.2;
     box-shadow: none;
   }
+
   10% {
     opacity: 1;
     box-shadow: 0 0 4px currentColor;
   }
+
   20% {
     opacity: 0.3;
   }
+
   35% {
     opacity: 1;
     box-shadow: 0 0 4px currentColor;
   }
+
   50% {
     opacity: 0.2;
   }
+
   65% {
     opacity: 1;
     box-shadow: 0 0 4px currentColor;
   }
+
   80% {
     opacity: 0.4;
   }
+
   90% {
     opacity: 1;
     box-shadow: 0 0 4px currentColor;
@@ -191,11 +206,13 @@
 
 /* LED Locator - parpadeo distintivo azul brillante como en datacenters */
 @keyframes ledLocator {
+
   0%,
   100% {
     opacity: 0.3;
     box-shadow: none;
   }
+
   50% {
     opacity: 1;
     box-shadow: 0 0 8px 2px currentColor;
@@ -212,7 +229,7 @@
 
 /* Grid pattern for background */
 .network-grid {
-  background-image: linear-gradient(rgba(0, 245, 212, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0, 245, 212, 0.03) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(100, 149, 237, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100, 149, 237, 0.05) 1px, transparent 1px);
   background-size: 50px 50px;
 }

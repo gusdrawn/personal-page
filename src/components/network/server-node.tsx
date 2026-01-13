@@ -21,20 +21,21 @@ export function ServerNode({ profile }: ServerNodeProps) {
           <div className="flex items-center justify-between mb-4 pb-4 border-b border-border">
             <div className="flex gap-1.5">
               <span
-                className="led-traffic-fast w-2 h-2 rounded-full bg-emerald-500 text-emerald-500"
+                className="led-traffic-fast w-2 h-2 rounded-full bg-primary text-primary"
                 style={{ animationDelay: "0s" }}
               />
               <span
-                className="led-traffic w-2 h-2 rounded-full bg-emerald-500 text-emerald-500"
+                className="led-traffic w-2 h-2 rounded-full bg-primary text-primary"
                 style={{ animationDelay: "0.3s" }}
               />
               <span
-                className="led-traffic-slow w-2 h-2 rounded-full bg-amber-500 text-amber-500"
+                className="led-traffic w-2 h-2 rounded-full bg-primary text-primary"
                 style={{ animationDelay: "0.6s" }}
               />
-              <span className="w-2 h-2 rounded-full bg-muted" />
+
             </div>
             <span className="text-[10px] font-mono text-muted-foreground">MAIN_SERVER</span>
+            <span className="w-2 h-2 rounded-full bg-primary" />
           </div>
 
           {/* Profile content */}
@@ -55,17 +56,14 @@ export function ServerNode({ profile }: ServerNodeProps) {
           {/* Server bottom panel - ports with traffic LEDs */}
           <div className="flex items-center justify-between mt-6 pt-4 border-t border-border">
             <div className="flex gap-2">
-              {[...Array(4)].map((_, i) => (
-                <div
-                  key={i}
-                  className="w-4 h-3 bg-secondary border border-border rounded-sm flex items-center justify-center"
-                >
-                  <span
-                    className={`led-traffic w-1.5 h-1 rounded-full ${i < 2 ? "bg-emerald-500 text-emerald-500" : "bg-muted"}`}
-                    style={{ animationDelay: `${i * 0.2}s` }}
-                  />
-                </div>
-              ))}
+              <span
+                className="led-traffic-fast w-2 h-2 rounded-full bg-primary text-primary"
+                style={{ animationDelay: "0s" }}
+              />
+              <span
+                className="led-traffic w-2 h-2 rounded-full bg-primary text-primary"
+                style={{ animationDelay: "0.3s" }}
+              />
             </div>
             <span className="text-[10px] font-mono text-muted-foreground">ETH 0/0/1-4</span>
           </div>

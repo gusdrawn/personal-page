@@ -12,7 +12,7 @@ const cvData = {
     name: "Gustavo Guillen",
     title: "Senior Network Engineer",
     tagline: "Chile | 10+ years optimizing large-scale networks & hybrid cloud architectures",
-    avatar: "/professional-portrait-tech-engineer-dark-backgroun.jpg",
+    avatar: "/gg-portrait.jpg",
   },
   about: {
     type: "router",
@@ -51,8 +51,17 @@ const cvData = {
     ],
   },
   socialLinks: [
+    { type: "twitter" as const, url: "https://twitter.com/gusdrawn", label: "Twitter" },
+    { type: "instagram" as const, url: "https://instagram.com/pagustavo/", label: "Instagram" },
+    { type: "facebook" as const, url: "https://www.facebook.com/gusdrawn", label: "Facebook" },
+    { type: "youtube" as const, url: "https://www.youtube.com/user/gusdrawn", label: "YouTube" },
+    { type: "linkedin" as const, url: "https://linkedin.com/in/gustavo-guillen/", label: "LinkedIn" },
+    { type: "github" as const, url: "https://github.com/gusdrawn", label: "GitHub" },
+    { type: "medium" as const, url: "https://medium.com/@gusdrawn", label: "Medium" },
+    { type: "kofi" as const, url: "https://ko-fi.com/gusdrawn", label: "Ko-fi" },
     { type: "email" as const, url: "mailto:jobs@gustavoguillen.com", label: "Email" },
-    { type: "linkedin" as const, url: "https://linkedin.com/in/gustavo-guillen", label: "LinkedIn" },
+    { type: "cv" as const, url: "https://gustavoguillen.com/GustavoGuillenCV_eng.pdf", label: "Download CV (ENG)" },
+    { type: "cv" as const, url: "https://gustavoguillen.com/GustavoGuillenCV_spa.pdf", label: "Download CV (SPA)" },
   ],
 }
 
@@ -70,7 +79,7 @@ export function NetworkTopology() {
       <NetworkBackground />
 
       {/* Cables SVG con líneas rectas */}
-      <NetworkCable startRef={serverRef} endRef={proxyRef} delay={0} />
+      <NetworkCable startRef={serverRef} endRef={proxyRef} delay={0} isPortChannel />
       <NetworkCable startRef={serverRef} endRef={aboutRef} delay={0.5} />
       <NetworkCable startRef={serverRef} endRef={experienceRef} delay={1} />
       <NetworkCable startRef={serverRef} endRef={educationRef} delay={1.5} />
@@ -80,15 +89,15 @@ export function NetworkTopology() {
       {/* Header minimalista */}
       <header className="relative z-10 px-6 py-8 md:px-12">
         <div className="flex items-center gap-2 text-muted-foreground font-mono text-xs">
-          <span className="led-traffic w-1.5 h-1.5 rounded-full bg-emerald-500 text-emerald-500"></span>
-          <span className="opacity-60">portfolio.network</span>
+          <span className="led-traffic w-1.5 h-1.5 rounded-full bg-primary text-primary"></span>
+          <span className="opacity-60">gustavoguillen.network.portfolio</span>
         </div>
       </header>
 
       {/* Main layout */}
       <div className="relative z-10 px-4 md:px-8 lg:px-16 pb-20">
         {/* Central Server - Profile */}
-        <div className="flex justify-center mb-8">
+        <div className="flex justify-center mb-20">
           <div ref={serverRef}>
             <ServerNode profile={cvData.profile} />
           </div>

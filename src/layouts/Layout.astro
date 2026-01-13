@@ -1,14 +1,23 @@
 ---
-import '@fontsource/geist-sans';
-import '@fontsource/geist-mono';
-import '../styles/globals.css';
+import "@fontsource/geist-sans";
+import "@fontsource/geist-mono";
+import "../styles/globals.css";
 
 interface Props {
 	title: string;
 	description?: string;
+	image?: string;
+	canonicalURL?: string;
 }
 
-const { title, description = "Ingeniero de Redes y Telecomunicaciones - Portfolio Personal" } = Astro.props;
+const {
+	title,
+	description = "Senior Network Engineer with 10+ years of experience in hybrid cloud, SD-WAN, and network automation. Portfolio of Gustavo Guillen.",
+	image = "/gg-portrait.jpg",
+	canonicalURL = Astro.url.href,
+} = Astro.props;
+
+const siteName = "Gustavo Guillen | Network Portfolio";
 ---
 
 <!doctype html>
@@ -16,22 +25,48 @@ const { title, description = "Ingeniero de Redes y Telecomunicaciones - Portfoli
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/icon.svg" />
+		<link rel="icon" type="image/png" href="/gg-icon.png" />
 		<meta name="generator" content={Astro.generator} />
+
+		<!-- Primary Meta Tags -->
 		<title>{title}</title>
+		<meta name="title" content={title} />
 		<meta name="description" content={description} />
-		
+		<link rel="canonical" href={canonicalURL} />
+
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={Astro.url} />
+		<meta property="og:title" content={title} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={new URL(image, Astro.url)} />
+		<meta property="og:site_name" content={siteName} />
+
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:url" content={Astro.url} />
+		<meta property="twitter:title" content={title} />
+		<meta property="twitter:description" content={description} />
+		<meta property="twitter:image" content={new URL(image, Astro.url)} />
+
+		<!-- Keywords -->
+		<meta
+			name="keywords"
+			content="Network Engineer, Senior Network Engineer, Cisco ACI, Juniper, Palo Alto, SD-WAN, Python Automation, Hybrid Cloud, Gustavo Guillen, Portfolio, Chile"
+		/>
+		<meta name="author" content="Gustavo Guillen" />
+		<meta name="robots" content="index, follow" />
+
 		<!-- Icons -->
-		<link rel="icon" href="/icon-light-32x32.png" media="(prefers-color-scheme: light)" />
-		<link rel="icon" href="/icon-dark-32x32.png" media="(prefers-color-scheme: dark)" />
-		<link rel="apple-touch-icon" href="/apple-icon.png" />
+		<link rel="apple-touch-icon" href="/gg-icon.png" />
 
 		<style is:global>
 			:root {
-				--font-sans: 'Geist Sans', 'Inter', system-ui, -apple-system, sans-serif;
-				--font-mono: 'Geist Mono', 'JetBrains Mono', monospace;
+				--font-sans:
+					"Geist Sans", "Inter", system-ui, -apple-system, sans-serif;
+				--font-mono: "Geist Mono", "JetBrains Mono", monospace;
 			}
-			
+
 			body {
 				font-family: var(--font-sans);
 			}
